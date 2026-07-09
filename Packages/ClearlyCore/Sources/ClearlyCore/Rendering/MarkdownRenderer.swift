@@ -27,7 +27,9 @@ public enum MarkdownRenderer {
             html = String(cString: buf)
             free(buf)
         } else {
-            return ""
+            // Last-resort preview shell: never return a blank body so the
+            // preview pane still has something to show if cmark fails.
+            return #"<pre class="render-fallback">\#(escapeHTML(markdown))</pre>"#
         }
         html = processMath(html)
         html = restoreEscapedMathDelimiters(in: html)

@@ -1055,6 +1055,26 @@ public enum PreviewCSS {
             display: inline;
         }
 
+        .math-fallback {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 0.95em;
+            color: var(--c-heading-secondary);
+            white-space: pre-wrap;
+        }
+
+        .mermaid-fallback,
+        .render-fallback {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 0.9em;
+            white-space: pre-wrap;
+            overflow-x: auto;
+            padding: 12px 14px;
+            border-radius: 8px;
+            background: var(--c-code-bg);
+            color: var(--c-text);
+            border: 1px solid var(--c-border-subtle);
+        }
+
         img {
             max-width: 100%;
             height: auto;

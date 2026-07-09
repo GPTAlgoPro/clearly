@@ -195,7 +195,7 @@ struct PreviewView_iOS: UIViewRepresentable {
         </script>
         \(MathSupport.scriptHTML(for: htmlBody))
         \(TableSupport.scriptHTML(for: htmlBody))
-        \(MermaidSupport.scriptHTML)
+        \(MermaidSupport.scriptHTML(for: htmlBody))
         \(MermaidLightboxSupport.scriptHTML(for: htmlBody))
         \(SyntaxHighlightSupport.scriptHTML(for: htmlBody))
         </html>
