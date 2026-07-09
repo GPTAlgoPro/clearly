@@ -26,11 +26,15 @@ struct DocumentDetailBody: View {
         }
         .animation(Theme.Motion.smooth, value: findState.isVisible)
         .navigationBarTitleDisplayMode(.inline)
-        // Keep Edit/Preview outside DocumentGroup's nav toolbar — the system
-        // title-menu chevron routinely swallows trailing ToolbarItems, which
-        // made the preview entry disappear even for valid markdown.
+        // Keep document actions outside DocumentGroup's nav toolbar — the
+        // system title-menu chevron routinely swallows trailing ToolbarItems.
         .safeAreaInset(edge: .bottom, spacing: 0) {
-            ModeBar_iOS(viewMode: $viewMode)
+            ModeBar_iOS(
+                viewMode: $viewMode,
+                isFindVisible: findState.isVisible,
+                onFind: { findState.toggle() },
+                onOutline: { showOutline = true }
+            )
         }
         .onChange(of: viewMode) { _, newMode in
             findState.activeMode = newMode
@@ -46,23 +50,6 @@ struct DocumentDetailBody: View {
             outlineState.parseHeadings(from: newText)
         }
         .watchExternalChanges(fileURL: fileURL, text: $document.text)
-        .toolbar {
-            ToolbarItem(placement: .topBarTrailing) {
-                Button {
-                    findState.toggle()
-                } label: {
-                    Image(systemName: "magnifyingglass")
-                }
-                .keyboardShortcut("f", modifiers: .command)
-                .accessibilityLabel("Find in note")
-            }
-            ToolbarItem(placement: .topBarTrailing) {
-                Button { showOutline = true } label: {
-                    Image(systemName: "list.bullet.indent")
-                }
-                .accessibilityLabel("Outline")
-            }
-        }
         .sheet(isPresented: $showOutline) {
             OutlineSheet_iOS(outlineState: outlineState, onJump: jumpToHeading)
         }
