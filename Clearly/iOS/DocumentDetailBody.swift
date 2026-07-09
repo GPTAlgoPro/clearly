@@ -26,6 +26,12 @@ struct DocumentDetailBody: View {
         }
         .animation(Theme.Motion.smooth, value: findState.isVisible)
         .navigationBarTitleDisplayMode(.inline)
+        // Keep Edit/Preview outside DocumentGroup's nav toolbar — the system
+        // title-menu chevron routinely swallows trailing ToolbarItems, which
+        // made the preview entry disappear even for valid markdown.
+        .safeAreaInset(edge: .bottom, spacing: 0) {
+            ModeBar_iOS(viewMode: $viewMode)
+        }
         .onChange(of: viewMode) { _, newMode in
             findState.activeMode = newMode
             if newMode != .edit, findState.isVisible {
@@ -41,14 +47,6 @@ struct DocumentDetailBody: View {
         }
         .watchExternalChanges(fileURL: fileURL, text: $document.text)
         .toolbar {
-            ToolbarItem(placement: .topBarTrailing) {
-                Button {
-                    viewMode = (viewMode == .edit) ? .preview : .edit
-                } label: {
-                    Image(systemName: viewMode == .edit ? "eye" : "square.and.pencil")
-                }
-                .accessibilityLabel(viewMode == .edit ? "Show preview" : "Show editor")
-            }
             ToolbarItem(placement: .topBarTrailing) {
                 Button {
                     findState.toggle()
