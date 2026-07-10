@@ -1,0 +1,1221 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0AC39F5682C5F020E30ABF1B /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = 7FBE213C85DC97D09EF7E04F /* AppIcon.icon */; };
+		0BE99558A7EB8067F83A857B /* ScratchpadMenuBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00E36810B905794317731F15 /* ScratchpadMenuBar.swift */; };
+		0E71BA093C8B44E14ED4A461 /* FindBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DBC7136DEFC310CA952ADC6 /* FindBarView.swift */; };
+		14B0F3478AFABBE488E75B26 /* katex.min.js in Resources */ = {isa = PBXBuildFile; fileRef = 0D99DCCC48F56191F8A57574 /* katex.min.js */; };
+		175B800F5CEDCDC13449FA5A /* highlight-theme.css in Resources */ = {isa = PBXBuildFile; fileRef = C7DCB8EB21362B8AB0F56733 /* highlight-theme.css */; };
+		1A4BA53E4AD81488128B79A3 /* katex.min.js in Resources */ = {isa = PBXBuildFile; fileRef = 0D99DCCC48F56191F8A57574 /* katex.min.js */; };
+		1AC74E9F3E44D1BFC13E0AE8 /* katex.min.js in Resources */ = {isa = PBXBuildFile; fileRef = 0D99DCCC48F56191F8A57574 /* katex.min.js */; };
+		1DD3B629701ECFFD32567210 /* ScratchpadManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33756D3E76CDBB341B14867E /* ScratchpadManager.swift */; };
+		1FEB9C9E7D68FE3EA7B1EE42 /* ClearlyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9592B6F649AB9DB996A1A56A /* ClearlyApp.swift */; };
+		21D5826319BDB9800E558978 /* svg-pan-zoom.min.js in Resources */ = {isa = PBXBuildFile; fileRef = 5C2122CEC82B54D761AEA0B1 /* svg-pan-zoom.min.js */; };
+		21FCF93B733BF2ADAD1A4A02 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = 7FBE213C85DC97D09EF7E04F /* AppIcon.icon */; };
+		2523A2417BBFE4C13BA95FC3 /* MarkdownDocument.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27E7A3BFFF25D84FFFA29EDA /* MarkdownDocument.swift */; };
+		288287C3CB797319405616DF /* mermaid.min.js in Resources */ = {isa = PBXBuildFile; fileRef = 27EDB197EE86BA3559A3F66B /* mermaid.min.js */; };
+		28F2D38CFA2FFBAD42502BB2 /* mermaid.min.js in Resources */ = {isa = PBXBuildFile; fileRef = 27EDB197EE86BA3559A3F66B /* mermaid.min.js */; };
+		2A1D3F13AD052FE8E00B884B /* ScratchpadUndoToast.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5042AFCAACC982D319FB58B1 /* ScratchpadUndoToast.swift */; };
+		2BE92EE310893554EBD12E39 /* ThumbnailProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8BC97EB22700F4ED3E1C036 /* ThumbnailProvider.swift */; };
+		2C2CBFD4654BA35FA19BECED /* JumpToLineBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = E22FD67B2AABACE0922CE3B1 /* JumpToLineBar.swift */; };
+		2E508F656D2C82A77A6CFF4E /* demo.md in Resources */ = {isa = PBXBuildFile; fileRef = E3351BF3F082BF5685793CC1 /* demo.md */; };
+		324CE062135E25164C7D6423 /* OutlineView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDC36C15C99E24736AAC14D7 /* OutlineView.swift */; };
+		3428F352FF6B12A6906D4017 /* FindOverlay_iOS.swift in Sources */ = {isa = PBXBuildFile; fileRef = C94AA3C8EFA1859FF210DDB5 /* FindOverlay_iOS.swift */; };
+		36324D86D62F33B54B9AE118 /* cmark in Frameworks */ = {isa = PBXBuildFile; productRef = 1CD35FCFD8F498FC6C33EF56 /* cmark */; };
+		37841F8D2B5C2473FC2DA6ED /* EditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E51DE45C70B835BE228F2490 /* EditorView.swift */; };
+		380216F3B2041712E4912A84 /* cmark in Frameworks */ = {isa = PBXBuildFile; productRef = F06679E9F36A24916B66EE9A /* cmark */; };
+		39B9381E572C96C992D4F5D1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BEBC017F83150BCD268B48DE /* Assets.xcassets */; };
+		3A3395CC56B1D6C68F2693C6 /* ScratchpadStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 378AC12CD769086EBE71A7E1 /* ScratchpadStore.swift */; };
+		41FC559A98939DC67126493C /* PreviewViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8ACCE75DC55D9D17FA2A7E3 /* PreviewViewController.swift */; };
+		41FF570B7034FB4DCF8FF1B8 /* ClearlyCore in Frameworks */ = {isa = PBXBuildFile; productRef = 851798AC5E1A8BE3CFD15EE6 /* ClearlyCore */; };
+		47E7FB8F3AFC21FF7E3B5792 /* getting-started.md in Resources */ = {isa = PBXBuildFile; fileRef = 7AEB838A2D5351E6131F12E6 /* getting-started.md */; };
+		49440541A65DB8E7E119D800 /* svg-pan-zoom.min.js in Resources */ = {isa = PBXBuildFile; fileRef = 5C2122CEC82B54D761AEA0B1 /* svg-pan-zoom.min.js */; };
+		4CB31700B07E06A203A5A666 /* cmark in Frameworks */ = {isa = PBXBuildFile; productRef = 4F8F9ABA36CD467E8F0C6BF6 /* cmark */; };
+		4D9E167CFF462A8DDEBC2D85 /* katex.min.css in Resources */ = {isa = PBXBuildFile; fileRef = FDF136C32226575C534DFCE2 /* katex.min.css */; };
+		501AEA257950530A9C5F22A7 /* ClearlyCore in Frameworks */ = {isa = PBXBuildFile; productRef = 621500ABB9C1B8116F2639F2 /* ClearlyCore */; };
+		536F349A7A20ED797B609FF9 /* LineNumberRulerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7F7C4406F0CD610B19724A9 /* LineNumberRulerView.swift */; };
+		5761527A96F818485B0EB270 /* highlight.min.js in Resources */ = {isa = PBXBuildFile; fileRef = 6A236EDE3B4B985B24054EFD /* highlight.min.js */; };
+		59268984B34BB76F6B2C7300 /* fonts in Resources */ = {isa = PBXBuildFile; fileRef = 4D7A6DF1CBE3CB7184156A56 /* fonts */; };
+		645A493131D7EF65E94794DD /* fonts in Resources */ = {isa = PBXBuildFile; fileRef = 4D7A6DF1CBE3CB7184156A56 /* fonts */; };
+		6DC23875E6D600B80AD4481F /* ClearlyCore in Frameworks */ = {isa = PBXBuildFile; productRef = C7BEB579DAB5EB6C9063B070 /* ClearlyCore */; };
+		707D36A43CAF340636EF4B25 /* Sparkle in Frameworks */ = {isa = PBXBuildFile; productRef = 4C17AD4DEAAC32FB97749C10 /* Sparkle */; };
+		7104FA994B0A39CB13243590 /* katex.min.js in Resources */ = {isa = PBXBuildFile; fileRef = 0D99DCCC48F56191F8A57574 /* katex.min.js */; };
+		730FDC09CE990281E6AA1402 /* AppShellSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F37DBA5A1765C0D92F4A258 /* AppShellSupport.swift */; };
+		81891BC74F3D5E1B664F36FB /* PreviewProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCCDEC099AB970DAE696639A /* PreviewProvider.swift */; };
+		8A8F171A44CC49A7B11EAF5B /* ScratchpadShellView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 664987E9A40242580FBBC804 /* ScratchpadShellView.swift */; };
+		8D0B49C92104B8FB0B5BCF95 /* katex.min.css in Resources */ = {isa = PBXBuildFile; fileRef = FDF136C32226575C534DFCE2 /* katex.min.css */; };
+		8D9B5DEEDD4D4F32678AD55C /* ClearlyTextView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05C813E2411E4FC07F38135D /* ClearlyTextView.swift */; };
+		8F368C054EB4B249C0FF0196 /* PDFExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8691B0810A1B0DA35A37591 /* PDFExporter.swift */; };
+		92F3DC4AE5E4C58CD2B7C5AA /* svg-pan-zoom.min.js in Resources */ = {isa = PBXBuildFile; fileRef = 5C2122CEC82B54D761AEA0B1 /* svg-pan-zoom.min.js */; };
+		9469BAE2692FA321FCB4CB48 /* EditorView_iOS.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CDCD67557D347555AA44FB8 /* EditorView_iOS.swift */; };
+		984F2C6D337CEB677B963126 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A139EA956962FEC3D906C5A /* SettingsView.swift */; };
+		995979C4D972C435C6F41345 /* PreviewView_iOS.swift in Sources */ = {isa = PBXBuildFile; fileRef = 945EE1898717DF117AF22F22 /* PreviewView_iOS.swift */; };
+		9A2ACACEA5C8F2EF5A72DB7E /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAC8C543EEFE20E1CC0A7142 /* ContentView.swift */; };
+		A466D79C84941828A3684D37 /* katex.min.css in Resources */ = {isa = PBXBuildFile; fileRef = FDF136C32226575C534DFCE2 /* katex.min.css */; };
+		AA55FAB50A220982546AD9A2 /* mermaid.min.js in Resources */ = {isa = PBXBuildFile; fileRef = 27EDB197EE86BA3559A3F66B /* mermaid.min.js */; };
+		AD0B0C901F53CF5B94DBD04A /* highlight.min.js in Resources */ = {isa = PBXBuildFile; fileRef = 6A236EDE3B4B985B24054EFD /* highlight.min.js */; };
+		AF386ABDD50FFD303290FE1D /* DocumentDetailBody.swift in Sources */ = {isa = PBXBuildFile; fileRef = B95AE5BDE5A6F6CB65A073EB /* DocumentDetailBody.swift */; };
+		AF6FBB4D81E950B550023212 /* ClearlyUITextView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEEF8734B5B7F58AFFB96507 /* ClearlyUITextView.swift */; };
+		B0C69FF5468975B4F2FDA68B /* svg-pan-zoom.min.js in Resources */ = {isa = PBXBuildFile; fileRef = 5C2122CEC82B54D761AEA0B1 /* svg-pan-zoom.min.js */; };
+		B377F0F5B95C4BAA9FDD744B /* fonts in Resources */ = {isa = PBXBuildFile; fileRef = 4D7A6DF1CBE3CB7184156A56 /* fonts */; };
+		B45B8F6C8E44E4630603BB5A /* highlight-theme.css in Resources */ = {isa = PBXBuildFile; fileRef = C7DCB8EB21362B8AB0F56733 /* highlight-theme.css */; };
+		B7D123914802E8E52DFE05EA /* ClearlyCore in Frameworks */ = {isa = PBXBuildFile; productRef = 7D639A29C3BA2BA68EA52AD3 /* ClearlyCore */; };
+		B9B8591DE86341AA8ED63F14 /* OutlineSheet_iOS.swift in Sources */ = {isa = PBXBuildFile; fileRef = B348147C9A4CE32444141361 /* OutlineSheet_iOS.swift */; };
+		C4C6F53493CFEC5ECD51441C /* katex.min.css in Resources */ = {isa = PBXBuildFile; fileRef = FDF136C32226575C534DFCE2 /* katex.min.css */; };
+		C551DEE72E3C298E5FCDE006 /* ClearlyThumbnail.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 636A6A0FA4CE347517BFF3D6 /* ClearlyThumbnail.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		C5A41F0715EFCE24C66FC926 /* MarkdownDocument.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27E7A3BFFF25D84FFFA29EDA /* MarkdownDocument.swift */; };
+		C7F93E34A547F178DF479B0E /* highlight-theme.css in Resources */ = {isa = PBXBuildFile; fileRef = C7DCB8EB21362B8AB0F56733 /* highlight-theme.css */; };
+		CA39442CBB1679E13F4EFC53 /* fonts in Resources */ = {isa = PBXBuildFile; fileRef = 4D7A6DF1CBE3CB7184156A56 /* fonts */; };
+		D050C033191239667717CB3C /* CopyActions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 599574E8508C038CD56675DA /* CopyActions.swift */; };
+		D196AD6B5FD777377346F382 /* highlight-theme.css in Resources */ = {isa = PBXBuildFile; fileRef = C7DCB8EB21362B8AB0F56733 /* highlight-theme.css */; };
+		D58A101328AD9BE69FD80627 /* ClearlyPreview.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 44A9203831268A9CA88E3AD4 /* ClearlyPreview.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		DD86B58715437173D772CBB8 /* ClearlyQuickLook.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 1BA8FDDCD8B9B99C0D7664CD /* ClearlyQuickLook.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		DE2E70CB364925F73B6546A4 /* highlight.min.js in Resources */ = {isa = PBXBuildFile; fileRef = 6A236EDE3B4B985B24054EFD /* highlight.min.js */; };
+		DF7E28F410658C6CBEFDB8CB /* BottomToolbar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C4F6226618073DB2CDA67CF /* BottomToolbar.swift */; };
+		E67B816C4E3FB19A27B9AB94 /* mermaid.min.js in Resources */ = {isa = PBXBuildFile; fileRef = 27EDB197EE86BA3559A3F66B /* mermaid.min.js */; };
+		EC85D6F57BE8804FC874D216 /* highlight.min.js in Resources */ = {isa = PBXBuildFile; fileRef = 6A236EDE3B4B985B24054EFD /* highlight.min.js */; };
+		ED5ACB9C5EA5C132B40E4C08 /* ScratchpadShortcuts.swift in Sources */ = {isa = PBXBuildFile; fileRef = C05C489CD6E64B40B0B99C3C /* ScratchpadShortcuts.swift */; };
+		EF0A351778FD6AB4E2380428 /* ClearlyApp_iOS.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87252211D62ED502BF49DD68 /* ClearlyApp_iOS.swift */; };
+		F82167D3A0B1694093C5EAAA /* EditorEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84D0C929BCBF82991FE2CFAA /* EditorEngine.swift */; };
+		FA8EE2CE641AEC8F17E205A4 /* ScratchpadHistoryPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0943BEC10F541173B293CF8 /* ScratchpadHistoryPicker.swift */; };
+		FB03EC6AC209F939A16DFE9B /* KeyboardShortcuts in Frameworks */ = {isa = PBXBuildFile; productRef = 9E77850CF34F786C7264D75A /* KeyboardShortcuts */; };
+		FCD07365BA837116BBE0E4A1 /* PreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CF51DA9E48E777FFFB12BDE /* PreviewView.swift */; };
+		FECCA26B83E0E49E22DCB66F /* ScratchpadEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5387255775DBE93B4978FA8 /* ScratchpadEditorView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		AF18256E231BE19B820EB13C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5EE7219604FDE0145387F921 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F8192E48608CC2549B719259;
+			remoteInfo = ClearlyQuickLook;
+		};
+		B453E8BD53909DC0105097BE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5EE7219604FDE0145387F921 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 76FFBE257A852E01CBEB37C1;
+			remoteInfo = "ClearlyThumbnail-iOS";
+		};
+		EB6F7760BAA95C246DD35C5D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5EE7219604FDE0145387F921 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 63191968145D5FF4AF6F5AF2;
+			remoteInfo = "ClearlyPreview-iOS";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		1408F2C87061E8D1E7E306A2 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				D58A101328AD9BE69FD80627 /* ClearlyPreview.appex in Embed Foundation Extensions */,
+				C551DEE72E3C298E5FCDE006 /* ClearlyThumbnail.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FD1C6AD541355A15BC49059B /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				DD86B58715437173D772CBB8 /* ClearlyQuickLook.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		00E36810B905794317731F15 /* ScratchpadMenuBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScratchpadMenuBar.swift; sourceTree = "<group>"; };
+		05C813E2411E4FC07F38135D /* ClearlyTextView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClearlyTextView.swift; sourceTree = "<group>"; };
+		0C4F6226618073DB2CDA67CF /* BottomToolbar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BottomToolbar.swift; sourceTree = "<group>"; };
+		0D99DCCC48F56191F8A57574 /* katex.min.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = katex.min.js; sourceTree = "<group>"; };
+		16DD5985858F7651175340C9 /* ClearlyPreview.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ClearlyPreview.entitlements; sourceTree = "<group>"; };
+		1BA8FDDCD8B9B99C0D7664CD /* ClearlyQuickLook.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ClearlyQuickLook.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		27016990ED3B86904986035B /* Clearly.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Clearly.entitlements; sourceTree = "<group>"; };
+		27E7A3BFFF25D84FFFA29EDA /* MarkdownDocument.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkdownDocument.swift; sourceTree = "<group>"; };
+		27EDB197EE86BA3559A3F66B /* mermaid.min.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = mermaid.min.js; sourceTree = "<group>"; };
+		33756D3E76CDBB341B14867E /* ScratchpadManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScratchpadManager.swift; sourceTree = "<group>"; };
+		378AC12CD769086EBE71A7E1 /* ScratchpadStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScratchpadStore.swift; sourceTree = "<group>"; };
+		3F37DBA5A1765C0D92F4A258 /* AppShellSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppShellSupport.swift; sourceTree = "<group>"; };
+		44A9203831268A9CA88E3AD4 /* ClearlyPreview.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ClearlyPreview.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		47FC4237271F6A316BA8E7B5 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		4CDCD67557D347555AA44FB8 /* EditorView_iOS.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditorView_iOS.swift; sourceTree = "<group>"; };
+		4D7A6DF1CBE3CB7184156A56 /* fonts */ = {isa = PBXFileReference; lastKnownFileType = folder; name = fonts; path = Shared/Resources/fonts; sourceTree = SOURCE_ROOT; };
+		5042AFCAACC982D319FB58B1 /* ScratchpadUndoToast.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScratchpadUndoToast.swift; sourceTree = "<group>"; };
+		599574E8508C038CD56675DA /* CopyActions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CopyActions.swift; sourceTree = "<group>"; };
+		5C2122CEC82B54D761AEA0B1 /* svg-pan-zoom.min.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "svg-pan-zoom.min.js"; sourceTree = "<group>"; };
+		5DBC7136DEFC310CA952ADC6 /* FindBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FindBarView.swift; sourceTree = "<group>"; };
+		5F47CA4163271D633E52276D /* ClearlyThumbnail.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ClearlyThumbnail.entitlements; sourceTree = "<group>"; };
+		624D47EFEB8A24A7CAB80917 /* Info-iOS.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "Info-iOS.plist"; sourceTree = "<group>"; };
+		636A6A0FA4CE347517BFF3D6 /* ClearlyThumbnail.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ClearlyThumbnail.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		664987E9A40242580FBBC804 /* ScratchpadShellView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScratchpadShellView.swift; sourceTree = "<group>"; };
+		6A236EDE3B4B985B24054EFD /* highlight.min.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = highlight.min.js; sourceTree = "<group>"; };
+		7A139EA956962FEC3D906C5A /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		7AEB838A2D5351E6131F12E6 /* getting-started.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "getting-started.md"; sourceTree = "<group>"; };
+		7FBE213C85DC97D09EF7E04F /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = wrapper.icon; path = AppIcon.icon; sourceTree = "<group>"; };
+		81BCD7363E4FA71BFECB7EAE /* Clearly Dev.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Clearly Dev.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		84D0C929BCBF82991FE2CFAA /* EditorEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditorEngine.swift; sourceTree = "<group>"; };
+		86263061A93A0123B4B77B22 /* ClearlyCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = ClearlyCore; path = Packages/ClearlyCore; sourceTree = SOURCE_ROOT; };
+		87252211D62ED502BF49DD68 /* ClearlyApp_iOS.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClearlyApp_iOS.swift; sourceTree = "<group>"; };
+		945EE1898717DF117AF22F22 /* PreviewView_iOS.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewView_iOS.swift; sourceTree = "<group>"; };
+		9592B6F649AB9DB996A1A56A /* ClearlyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClearlyApp.swift; sourceTree = "<group>"; };
+		9B25EDA0D04A84D9035C8974 /* Clearly Dev.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Clearly Dev.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		9CABA138CF63B1DC5677EE76 /* ClearlyQuickLook.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ClearlyQuickLook.entitlements; sourceTree = "<group>"; };
+		9CF51DA9E48E777FFFB12BDE /* PreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewView.swift; sourceTree = "<group>"; };
+		A5387255775DBE93B4978FA8 /* ScratchpadEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScratchpadEditorView.swift; sourceTree = "<group>"; };
+		A8ACCE75DC55D9D17FA2A7E3 /* PreviewViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewViewController.swift; sourceTree = "<group>"; };
+		B348147C9A4CE32444141361 /* OutlineSheet_iOS.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineSheet_iOS.swift; sourceTree = "<group>"; };
+		B95AE5BDE5A6F6CB65A073EB /* DocumentDetailBody.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentDetailBody.swift; sourceTree = "<group>"; };
+		BAC8C543EEFE20E1CC0A7142 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		BEBC017F83150BCD268B48DE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C05C489CD6E64B40B0B99C3C /* ScratchpadShortcuts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScratchpadShortcuts.swift; sourceTree = "<group>"; };
+		C7DCB8EB21362B8AB0F56733 /* highlight-theme.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = "highlight-theme.css"; sourceTree = "<group>"; };
+		C94AA3C8EFA1859FF210DDB5 /* FindOverlay_iOS.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FindOverlay_iOS.swift; sourceTree = "<group>"; };
+		CA9E92AA6EF56BB0F664DC13 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		CDC36C15C99E24736AAC14D7 /* OutlineView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineView.swift; sourceTree = "<group>"; };
+		CEEF8734B5B7F58AFFB96507 /* ClearlyUITextView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClearlyUITextView.swift; sourceTree = "<group>"; };
+		CF9EAA400F415E6C901F7796 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		D0943BEC10F541173B293CF8 /* ScratchpadHistoryPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScratchpadHistoryPicker.swift; sourceTree = "<group>"; };
+		DCCDEC099AB970DAE696639A /* PreviewProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewProvider.swift; sourceTree = "<group>"; };
+		E22FD67B2AABACE0922CE3B1 /* JumpToLineBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JumpToLineBar.swift; sourceTree = "<group>"; };
+		E3351BF3F082BF5685793CC1 /* demo.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = demo.md; sourceTree = "<group>"; };
+		E3EE94E044951FF1AFD950DC /* Clearly-AppStore.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "Clearly-AppStore.entitlements"; sourceTree = "<group>"; };
+		E51DE45C70B835BE228F2490 /* EditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditorView.swift; sourceTree = "<group>"; };
+		E7F7C4406F0CD610B19724A9 /* LineNumberRulerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LineNumberRulerView.swift; sourceTree = "<group>"; };
+		E8BC97EB22700F4ED3E1C036 /* ThumbnailProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThumbnailProvider.swift; sourceTree = "<group>"; };
+		F3B1530B602BDB58ECF823A8 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		F659ED00CF680D8A3CC46AB8 /* Clearly-iOS.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "Clearly-iOS.entitlements"; sourceTree = "<group>"; };
+		F8691B0810A1B0DA35A37591 /* PDFExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFExporter.swift; sourceTree = "<group>"; };
+		FDF136C32226575C534DFCE2 /* katex.min.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = katex.min.css; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		176A868AD234E15A6C4DF2EE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				501AEA257950530A9C5F22A7 /* ClearlyCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B5C6983BC1FE13628740CCBC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B7D123914802E8E52DFE05EA /* ClearlyCore in Frameworks */,
+				36324D86D62F33B54B9AE118 /* cmark in Frameworks */,
+				707D36A43CAF340636EF4B25 /* Sparkle in Frameworks */,
+				FB03EC6AC209F939A16DFE9B /* KeyboardShortcuts in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CBABEF2DB80BEFA1F73A81AA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6DC23875E6D600B80AD4481F /* ClearlyCore in Frameworks */,
+				380216F3B2041712E4912A84 /* cmark in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D19D2B881D820EE84928E98D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				41FF570B7034FB4DCF8FF1B8 /* ClearlyCore in Frameworks */,
+				4CB31700B07E06A203A5A666 /* cmark in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3A69D8D7B89314577A354F17 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				F659ED00CF680D8A3CC46AB8 /* Clearly-iOS.entitlements */,
+				87252211D62ED502BF49DD68 /* ClearlyApp_iOS.swift */,
+				CEEF8734B5B7F58AFFB96507 /* ClearlyUITextView.swift */,
+				B95AE5BDE5A6F6CB65A073EB /* DocumentDetailBody.swift */,
+				4CDCD67557D347555AA44FB8 /* EditorView_iOS.swift */,
+				C94AA3C8EFA1859FF210DDB5 /* FindOverlay_iOS.swift */,
+				624D47EFEB8A24A7CAB80917 /* Info-iOS.plist */,
+				B348147C9A4CE32444141361 /* OutlineSheet_iOS.swift */,
+				945EE1898717DF117AF22F22 /* PreviewView_iOS.swift */,
+				C76EDB2F6E578F2DC03C5040 /* PreviewExtension */,
+				D6C3CE3EC0F9E94ECC089F7E /* ThumbnailExtension */,
+			);
+			path = iOS;
+			sourceTree = "<group>";
+		};
+		5B75BD5FA3D496A4CE891AB2 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				86263061A93A0123B4B77B22 /* ClearlyCore */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		985F17BFD63BA479DD8139C6 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				E3351BF3F082BF5685793CC1 /* demo.md */,
+				4D7A6DF1CBE3CB7184156A56 /* fonts */,
+				7AEB838A2D5351E6131F12E6 /* getting-started.md */,
+				C7DCB8EB21362B8AB0F56733 /* highlight-theme.css */,
+				6A236EDE3B4B985B24054EFD /* highlight.min.js */,
+				FDF136C32226575C534DFCE2 /* katex.min.css */,
+				0D99DCCC48F56191F8A57574 /* katex.min.js */,
+				27EDB197EE86BA3559A3F66B /* mermaid.min.js */,
+				5C2122CEC82B54D761AEA0B1 /* svg-pan-zoom.min.js */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A7FEBB1C57877AFCD7F3F76E = {
+			isa = PBXGroup;
+			children = (
+				E38C48B093C9E8FD906B5243 /* Clearly */,
+				FE0C07A12F8A91280F84F3F1 /* ClearlyQuickLook */,
+				5B75BD5FA3D496A4CE891AB2 /* Packages */,
+				FF74D06174091ABD9EEB06F6 /* Shared */,
+				E0B0B45B59B7DCEC871E594F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C76EDB2F6E578F2DC03C5040 /* PreviewExtension */ = {
+			isa = PBXGroup;
+			children = (
+				16DD5985858F7651175340C9 /* ClearlyPreview.entitlements */,
+				CF9EAA400F415E6C901F7796 /* Info.plist */,
+				A8ACCE75DC55D9D17FA2A7E3 /* PreviewViewController.swift */,
+			);
+			path = PreviewExtension;
+			sourceTree = "<group>";
+		};
+		D6C3CE3EC0F9E94ECC089F7E /* ThumbnailExtension */ = {
+			isa = PBXGroup;
+			children = (
+				5F47CA4163271D633E52276D /* ClearlyThumbnail.entitlements */,
+				47FC4237271F6A316BA8E7B5 /* Info.plist */,
+				E8BC97EB22700F4ED3E1C036 /* ThumbnailProvider.swift */,
+			);
+			path = ThumbnailExtension;
+			sourceTree = "<group>";
+		};
+		E0B0B45B59B7DCEC871E594F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9B25EDA0D04A84D9035C8974 /* Clearly Dev.app */,
+				81BCD7363E4FA71BFECB7EAE /* Clearly Dev.app */,
+				44A9203831268A9CA88E3AD4 /* ClearlyPreview.appex */,
+				1BA8FDDCD8B9B99C0D7664CD /* ClearlyQuickLook.appex */,
+				636A6A0FA4CE347517BFF3D6 /* ClearlyThumbnail.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E38C48B093C9E8FD906B5243 /* Clearly */ = {
+			isa = PBXGroup;
+			children = (
+				7FBE213C85DC97D09EF7E04F /* AppIcon.icon */,
+				3F37DBA5A1765C0D92F4A258 /* AppShellSupport.swift */,
+				BEBC017F83150BCD268B48DE /* Assets.xcassets */,
+				0C4F6226618073DB2CDA67CF /* BottomToolbar.swift */,
+				E3EE94E044951FF1AFD950DC /* Clearly-AppStore.entitlements */,
+				27016990ED3B86904986035B /* Clearly.entitlements */,
+				9592B6F649AB9DB996A1A56A /* ClearlyApp.swift */,
+				05C813E2411E4FC07F38135D /* ClearlyTextView.swift */,
+				BAC8C543EEFE20E1CC0A7142 /* ContentView.swift */,
+				599574E8508C038CD56675DA /* CopyActions.swift */,
+				84D0C929BCBF82991FE2CFAA /* EditorEngine.swift */,
+				E51DE45C70B835BE228F2490 /* EditorView.swift */,
+				5DBC7136DEFC310CA952ADC6 /* FindBarView.swift */,
+				CA9E92AA6EF56BB0F664DC13 /* Info.plist */,
+				E22FD67B2AABACE0922CE3B1 /* JumpToLineBar.swift */,
+				E7F7C4406F0CD610B19724A9 /* LineNumberRulerView.swift */,
+				27E7A3BFFF25D84FFFA29EDA /* MarkdownDocument.swift */,
+				CDC36C15C99E24736AAC14D7 /* OutlineView.swift */,
+				F8691B0810A1B0DA35A37591 /* PDFExporter.swift */,
+				9CF51DA9E48E777FFFB12BDE /* PreviewView.swift */,
+				A5387255775DBE93B4978FA8 /* ScratchpadEditorView.swift */,
+				D0943BEC10F541173B293CF8 /* ScratchpadHistoryPicker.swift */,
+				33756D3E76CDBB341B14867E /* ScratchpadManager.swift */,
+				00E36810B905794317731F15 /* ScratchpadMenuBar.swift */,
+				664987E9A40242580FBBC804 /* ScratchpadShellView.swift */,
+				C05C489CD6E64B40B0B99C3C /* ScratchpadShortcuts.swift */,
+				378AC12CD769086EBE71A7E1 /* ScratchpadStore.swift */,
+				5042AFCAACC982D319FB58B1 /* ScratchpadUndoToast.swift */,
+				7A139EA956962FEC3D906C5A /* SettingsView.swift */,
+				3A69D8D7B89314577A354F17 /* iOS */,
+			);
+			path = Clearly;
+			sourceTree = "<group>";
+		};
+		FE0C07A12F8A91280F84F3F1 /* ClearlyQuickLook */ = {
+			isa = PBXGroup;
+			children = (
+				9CABA138CF63B1DC5677EE76 /* ClearlyQuickLook.entitlements */,
+				F3B1530B602BDB58ECF823A8 /* Info.plist */,
+				DCCDEC099AB970DAE696639A /* PreviewProvider.swift */,
+			);
+			path = ClearlyQuickLook;
+			sourceTree = "<group>";
+		};
+		FF74D06174091ABD9EEB06F6 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				985F17BFD63BA479DD8139C6 /* Resources */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		621F277BECC334244B1FAC1A /* Clearly */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D4D2AE3A0A4561242CA5A261 /* Build configuration list for PBXNativeTarget "Clearly" */;
+			buildPhases = (
+				657779BBF7D32985FCEB5EB1 /* Sources */,
+				7CE627A53393BFFE49FF4C1E /* Resources */,
+				B5C6983BC1FE13628740CCBC /* Frameworks */,
+				FD1C6AD541355A15BC49059B /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				968A8B203512F4541A2F2141 /* PBXTargetDependency */,
+			);
+			name = Clearly;
+			packageProductDependencies = (
+				7D639A29C3BA2BA68EA52AD3 /* ClearlyCore */,
+				1CD35FCFD8F498FC6C33EF56 /* cmark */,
+				4C17AD4DEAAC32FB97749C10 /* Sparkle */,
+				9E77850CF34F786C7264D75A /* KeyboardShortcuts */,
+			);
+			productName = Clearly;
+			productReference = 81BCD7363E4FA71BFECB7EAE /* Clearly Dev.app */;
+			productType = "com.apple.product-type.application";
+		};
+		63191968145D5FF4AF6F5AF2 /* ClearlyPreview-iOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6FD74BC3059CF3DC599271F5 /* Build configuration list for PBXNativeTarget "ClearlyPreview-iOS" */;
+			buildPhases = (
+				2936CFBB2F4DD98CCD289BEF /* Sources */,
+				2A834E2E60AB23FB341ED84D /* Resources */,
+				D19D2B881D820EE84928E98D /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "ClearlyPreview-iOS";
+			packageProductDependencies = (
+				851798AC5E1A8BE3CFD15EE6 /* ClearlyCore */,
+				4F8F9ABA36CD467E8F0C6BF6 /* cmark */,
+			);
+			productName = "ClearlyPreview-iOS";
+			productReference = 44A9203831268A9CA88E3AD4 /* ClearlyPreview.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		76FFBE257A852E01CBEB37C1 /* ClearlyThumbnail-iOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 785FA97D266B3E50193BE4EE /* Build configuration list for PBXNativeTarget "ClearlyThumbnail-iOS" */;
+			buildPhases = (
+				BE4C9D64C415C4FC15B06222 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "ClearlyThumbnail-iOS";
+			packageProductDependencies = (
+			);
+			productName = "ClearlyThumbnail-iOS";
+			productReference = 636A6A0FA4CE347517BFF3D6 /* ClearlyThumbnail.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		B075C9BF0101DBD292A6A59C /* Clearly-iOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1654B99294A968683C12FA0C /* Build configuration list for PBXNativeTarget "Clearly-iOS" */;
+			buildPhases = (
+				BBC14FFF87D2DD6A12237308 /* Sources */,
+				4ED186DEAA224172383B032F /* Resources */,
+				176A868AD234E15A6C4DF2EE /* Frameworks */,
+				1408F2C87061E8D1E7E306A2 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F24EFA9B72F277BF30E6D290 /* PBXTargetDependency */,
+				43A49B5FCD5B42439B5BC514 /* PBXTargetDependency */,
+			);
+			name = "Clearly-iOS";
+			packageProductDependencies = (
+				621500ABB9C1B8116F2639F2 /* ClearlyCore */,
+			);
+			productName = "Clearly-iOS";
+			productReference = 9B25EDA0D04A84D9035C8974 /* Clearly Dev.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F8192E48608CC2549B719259 /* ClearlyQuickLook */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F65A98AE08EDCFA7F0E4B353 /* Build configuration list for PBXNativeTarget "ClearlyQuickLook" */;
+			buildPhases = (
+				62C2236F349CCBF24EABD568 /* Sources */,
+				8341341D0A6CFCBA84EB0BFB /* Resources */,
+				CBABEF2DB80BEFA1F73A81AA /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ClearlyQuickLook;
+			packageProductDependencies = (
+				C7BEB579DAB5EB6C9063B070 /* ClearlyCore */,
+				F06679E9F36A24916B66EE9A /* cmark */,
+			);
+			productName = ClearlyQuickLook;
+			productReference = 1BA8FDDCD8B9B99C0D7664CD /* ClearlyQuickLook.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5EE7219604FDE0145387F921 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					621F277BECC334244B1FAC1A = {
+						ProvisioningStyle = Automatic;
+					};
+					63191968145D5FF4AF6F5AF2 = {
+						ProvisioningStyle = Automatic;
+					};
+					76FFBE257A852E01CBEB37C1 = {
+						ProvisioningStyle = Automatic;
+					};
+					B075C9BF0101DBD292A6A59C = {
+						ProvisioningStyle = Automatic;
+					};
+					F8192E48608CC2549B719259 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = D9E9242FEB90FF2704CD0941 /* Build configuration list for PBXProject "Clearly" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = A7FEBB1C57877AFCD7F3F76E;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A0217032D4074678ED2CE150 /* XCRemoteSwiftPackageReference "KeyboardShortcuts" */,
+				F1BE1CF3DD48DC6374FC4D70 /* XCRemoteSwiftPackageReference "Sparkle" */,
+				DF909E3E8BC8362B49709755 /* XCRemoteSwiftPackageReference "cmark-gfm" */,
+				365A722555EC0CFE951485B3 /* XCLocalSwiftPackageReference "Packages/ClearlyCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = E0B0B45B59B7DCEC871E594F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				621F277BECC334244B1FAC1A /* Clearly */,
+				B075C9BF0101DBD292A6A59C /* Clearly-iOS */,
+				63191968145D5FF4AF6F5AF2 /* ClearlyPreview-iOS */,
+				F8192E48608CC2549B719259 /* ClearlyQuickLook */,
+				76FFBE257A852E01CBEB37C1 /* ClearlyThumbnail-iOS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2A834E2E60AB23FB341ED84D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				59268984B34BB76F6B2C7300 /* fonts in Resources */,
+				D196AD6B5FD777377346F382 /* highlight-theme.css in Resources */,
+				5761527A96F818485B0EB270 /* highlight.min.js in Resources */,
+				4D9E167CFF462A8DDEBC2D85 /* katex.min.css in Resources */,
+				1AC74E9F3E44D1BFC13E0AE8 /* katex.min.js in Resources */,
+				28F2D38CFA2FFBAD42502BB2 /* mermaid.min.js in Resources */,
+				21D5826319BDB9800E558978 /* svg-pan-zoom.min.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4ED186DEAA224172383B032F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				21FCF93B733BF2ADAD1A4A02 /* AppIcon.icon in Resources */,
+				B377F0F5B95C4BAA9FDD744B /* fonts in Resources */,
+				175B800F5CEDCDC13449FA5A /* highlight-theme.css in Resources */,
+				AD0B0C901F53CF5B94DBD04A /* highlight.min.js in Resources */,
+				A466D79C84941828A3684D37 /* katex.min.css in Resources */,
+				14B0F3478AFABBE488E75B26 /* katex.min.js in Resources */,
+				288287C3CB797319405616DF /* mermaid.min.js in Resources */,
+				92F3DC4AE5E4C58CD2B7C5AA /* svg-pan-zoom.min.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7CE627A53393BFFE49FF4C1E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0AC39F5682C5F020E30ABF1B /* AppIcon.icon in Resources */,
+				39B9381E572C96C992D4F5D1 /* Assets.xcassets in Resources */,
+				2E508F656D2C82A77A6CFF4E /* demo.md in Resources */,
+				CA39442CBB1679E13F4EFC53 /* fonts in Resources */,
+				47E7FB8F3AFC21FF7E3B5792 /* getting-started.md in Resources */,
+				B45B8F6C8E44E4630603BB5A /* highlight-theme.css in Resources */,
+				EC85D6F57BE8804FC874D216 /* highlight.min.js in Resources */,
+				8D0B49C92104B8FB0B5BCF95 /* katex.min.css in Resources */,
+				7104FA994B0A39CB13243590 /* katex.min.js in Resources */,
+				E67B816C4E3FB19A27B9AB94 /* mermaid.min.js in Resources */,
+				B0C69FF5468975B4F2FDA68B /* svg-pan-zoom.min.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8341341D0A6CFCBA84EB0BFB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				645A493131D7EF65E94794DD /* fonts in Resources */,
+				C7F93E34A547F178DF479B0E /* highlight-theme.css in Resources */,
+				DE2E70CB364925F73B6546A4 /* highlight.min.js in Resources */,
+				C4C6F53493CFEC5ECD51441C /* katex.min.css in Resources */,
+				1A4BA53E4AD81488128B79A3 /* katex.min.js in Resources */,
+				AA55FAB50A220982546AD9A2 /* mermaid.min.js in Resources */,
+				49440541A65DB8E7E119D800 /* svg-pan-zoom.min.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2936CFBB2F4DD98CCD289BEF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				41FC559A98939DC67126493C /* PreviewViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		62C2236F349CCBF24EABD568 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				81891BC74F3D5E1B664F36FB /* PreviewProvider.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		657779BBF7D32985FCEB5EB1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				730FDC09CE990281E6AA1402 /* AppShellSupport.swift in Sources */,
+				DF7E28F410658C6CBEFDB8CB /* BottomToolbar.swift in Sources */,
+				1FEB9C9E7D68FE3EA7B1EE42 /* ClearlyApp.swift in Sources */,
+				8D9B5DEEDD4D4F32678AD55C /* ClearlyTextView.swift in Sources */,
+				9A2ACACEA5C8F2EF5A72DB7E /* ContentView.swift in Sources */,
+				D050C033191239667717CB3C /* CopyActions.swift in Sources */,
+				F82167D3A0B1694093C5EAAA /* EditorEngine.swift in Sources */,
+				37841F8D2B5C2473FC2DA6ED /* EditorView.swift in Sources */,
+				0E71BA093C8B44E14ED4A461 /* FindBarView.swift in Sources */,
+				2C2CBFD4654BA35FA19BECED /* JumpToLineBar.swift in Sources */,
+				536F349A7A20ED797B609FF9 /* LineNumberRulerView.swift in Sources */,
+				C5A41F0715EFCE24C66FC926 /* MarkdownDocument.swift in Sources */,
+				324CE062135E25164C7D6423 /* OutlineView.swift in Sources */,
+				8F368C054EB4B249C0FF0196 /* PDFExporter.swift in Sources */,
+				FCD07365BA837116BBE0E4A1 /* PreviewView.swift in Sources */,
+				FECCA26B83E0E49E22DCB66F /* ScratchpadEditorView.swift in Sources */,
+				FA8EE2CE641AEC8F17E205A4 /* ScratchpadHistoryPicker.swift in Sources */,
+				1DD3B629701ECFFD32567210 /* ScratchpadManager.swift in Sources */,
+				0BE99558A7EB8067F83A857B /* ScratchpadMenuBar.swift in Sources */,
+				8A8F171A44CC49A7B11EAF5B /* ScratchpadShellView.swift in Sources */,
+				ED5ACB9C5EA5C132B40E4C08 /* ScratchpadShortcuts.swift in Sources */,
+				3A3395CC56B1D6C68F2693C6 /* ScratchpadStore.swift in Sources */,
+				2A1D3F13AD052FE8E00B884B /* ScratchpadUndoToast.swift in Sources */,
+				984F2C6D337CEB677B963126 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BBC14FFF87D2DD6A12237308 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EF0A351778FD6AB4E2380428 /* ClearlyApp_iOS.swift in Sources */,
+				AF6FBB4D81E950B550023212 /* ClearlyUITextView.swift in Sources */,
+				AF386ABDD50FFD303290FE1D /* DocumentDetailBody.swift in Sources */,
+				9469BAE2692FA321FCB4CB48 /* EditorView_iOS.swift in Sources */,
+				3428F352FF6B12A6906D4017 /* FindOverlay_iOS.swift in Sources */,
+				2523A2417BBFE4C13BA95FC3 /* MarkdownDocument.swift in Sources */,
+				B9B8591DE86341AA8ED63F14 /* OutlineSheet_iOS.swift in Sources */,
+				995979C4D972C435C6F41345 /* PreviewView_iOS.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BE4C9D64C415C4FC15B06222 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2BE92EE310893554EBD12E39 /* ThumbnailProvider.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		43A49B5FCD5B42439B5BC514 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 76FFBE257A852E01CBEB37C1 /* ClearlyThumbnail-iOS */;
+			targetProxy = B453E8BD53909DC0105097BE /* PBXContainerItemProxy */;
+		};
+		968A8B203512F4541A2F2141 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F8192E48608CC2549B719259 /* ClearlyQuickLook */;
+			targetProxy = AF18256E231BE19B820EB13C /* PBXContainerItemProxy */;
+		};
+		F24EFA9B72F277BF30E6D290 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 63191968145D5FF4AF6F5AF2 /* ClearlyPreview-iOS */;
+			targetProxy = EB6F7760BAA95C246DD35C5D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		15F38A2612201F8535812403 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx27.0;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		3C61F593A6F2D26F35DBDF88 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Clearly/iOS/ThumbnailExtension/ClearlyThumbnail.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = M97RTV2PQG;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Clearly/iOS/ThumbnailExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 2.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sabotage.clearly.thumbnail;
+				PRODUCT_NAME = ClearlyThumbnail;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		564DE7898F497B3149F1A9A9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Clearly/iOS/PreviewExtension/ClearlyPreview.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = W33JZPPPFN;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Clearly/iOS/PreviewExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 2.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sabotage.clearly.preview;
+				PRODUCT_NAME = ClearlyPreview;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		57FA5E475658DA172EE308DF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ClearlyQuickLook/ClearlyQuickLook.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = M97RTV2PQG;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ClearlyQuickLook/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 3.2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sabotage.clearly.quicklook;
+				PRODUCT_NAME = ClearlyQuickLook;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		5F1B8B2E16147C61F1B607E6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx27.0;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		71F81C01BF06BBC4281D6921 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "Clearly/iOS/Clearly-iOS.entitlements";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = M97RTV2PQG;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Clearly/iOS/Info-iOS.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sabotage.clearly.dev;
+				PRODUCT_NAME = "Clearly Dev";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		853A1B94717820A53016398E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Clearly/iOS/ThumbnailExtension/ClearlyThumbnail.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = M97RTV2PQG;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Clearly/iOS/ThumbnailExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 2.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sabotage.clearly.dev.thumbnail;
+				PRODUCT_NAME = ClearlyThumbnail;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		925B1FDEACEF55C880284506 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Clearly/iOS/PreviewExtension/ClearlyPreview.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = M97RTV2PQG;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Clearly/iOS/PreviewExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 2.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sabotage.clearly.dev.preview;
+				PRODUCT_NAME = ClearlyPreview;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C81413D1FD0471C64F65B95C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "Clearly/iOS/Clearly-iOS.entitlements";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = M97RTV2PQG;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Clearly/iOS/Info-iOS.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sabotage.clearly;
+				PRODUCT_NAME = Clearly;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		CF0219BB7FAA8BB36E93795E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Clearly/Clearly.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = M97RTV2PQG;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Clearly/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 3.2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sabotage.clearly.dev;
+				PRODUCT_NAME = "Clearly Dev";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		F1272F65313115A04E59F83D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ClearlyQuickLook/ClearlyQuickLook.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = M97RTV2PQG;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ClearlyQuickLook/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 3.2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sabotage.clearly.dev.quicklook;
+				PRODUCT_NAME = ClearlyQuickLook;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		F99EE46322B38136ED092C08 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Clearly/Clearly.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = M97RTV2PQG;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Clearly/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 3.2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sabotage.clearly;
+				PRODUCT_NAME = Clearly;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1654B99294A968683C12FA0C /* Build configuration list for PBXNativeTarget "Clearly-iOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				71F81C01BF06BBC4281D6921 /* Debug */,
+				C81413D1FD0471C64F65B95C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6FD74BC3059CF3DC599271F5 /* Build configuration list for PBXNativeTarget "ClearlyPreview-iOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				925B1FDEACEF55C880284506 /* Debug */,
+				564DE7898F497B3149F1A9A9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		785FA97D266B3E50193BE4EE /* Build configuration list for PBXNativeTarget "ClearlyThumbnail-iOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				853A1B94717820A53016398E /* Debug */,
+				3C61F593A6F2D26F35DBDF88 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D4D2AE3A0A4561242CA5A261 /* Build configuration list for PBXNativeTarget "Clearly" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CF0219BB7FAA8BB36E93795E /* Debug */,
+				F99EE46322B38136ED092C08 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D9E9242FEB90FF2704CD0941 /* Build configuration list for PBXProject "Clearly" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5F1B8B2E16147C61F1B607E6 /* Debug */,
+				15F38A2612201F8535812403 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F65A98AE08EDCFA7F0E4B353 /* Build configuration list for PBXNativeTarget "ClearlyQuickLook" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F1272F65313115A04E59F83D /* Debug */,
+				57FA5E475658DA172EE308DF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		365A722555EC0CFE951485B3 /* XCLocalSwiftPackageReference "Packages/ClearlyCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/ClearlyCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		A0217032D4074678ED2CE150 /* XCRemoteSwiftPackageReference "KeyboardShortcuts" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/sindresorhus/KeyboardShortcuts";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.1.0;
+			};
+		};
+		DF909E3E8BC8362B49709755 /* XCRemoteSwiftPackageReference "cmark-gfm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/brokenhandsio/cmark-gfm.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.1.0;
+			};
+		};
+		F1BE1CF3DD48DC6374FC4D70 /* XCRemoteSwiftPackageReference "Sparkle" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/sparkle-project/Sparkle";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.6.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1CD35FCFD8F498FC6C33EF56 /* cmark */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = DF909E3E8BC8362B49709755 /* XCRemoteSwiftPackageReference "cmark-gfm" */;
+			productName = cmark;
+		};
+		4C17AD4DEAAC32FB97749C10 /* Sparkle */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F1BE1CF3DD48DC6374FC4D70 /* XCRemoteSwiftPackageReference "Sparkle" */;
+			productName = Sparkle;
+		};
+		4F8F9ABA36CD467E8F0C6BF6 /* cmark */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = DF909E3E8BC8362B49709755 /* XCRemoteSwiftPackageReference "cmark-gfm" */;
+			productName = cmark;
+		};
+		621500ABB9C1B8116F2639F2 /* ClearlyCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ClearlyCore;
+		};
+		7D639A29C3BA2BA68EA52AD3 /* ClearlyCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ClearlyCore;
+		};
+		851798AC5E1A8BE3CFD15EE6 /* ClearlyCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ClearlyCore;
+		};
+		9E77850CF34F786C7264D75A /* KeyboardShortcuts */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A0217032D4074678ED2CE150 /* XCRemoteSwiftPackageReference "KeyboardShortcuts" */;
+			productName = KeyboardShortcuts;
+		};
+		C7BEB579DAB5EB6C9063B070 /* ClearlyCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ClearlyCore;
+		};
+		F06679E9F36A24916B66EE9A /* cmark */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = DF909E3E8BC8362B49709755 /* XCRemoteSwiftPackageReference "cmark-gfm" */;
+			productName = cmark;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 5EE7219604FDE0145387F921 /* Project object */;
+}

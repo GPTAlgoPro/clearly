@@ -1,10 +1,10 @@
-*.xcodeproj
+# *.xcodeproj
 DerivedData/
-xcuserdata/
+# xcuserdata/
 .build/
 .build-derived*/
 build/
-*.xcworkspace
+# *.xcworkspace
 .DS_Store
 .env
 .context/
@@ -13,4 +13,4 @@ ClearlyWYSIWYGWeb/node_modules/
 ClearlyWYSIWYGWeb/perf/dist/
 ClearlyWYSIWYGWeb/perf/fixtures/
 ClearlyWYSIWYGWeb/test/dist/
-Packages/ClearlyCore/Package.resolved
+# Packages/ClearlyCore/Package.resolved
