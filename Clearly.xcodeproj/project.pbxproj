@@ -27,6 +27,7 @@
 		2E508F656D2C82A77A6CFF4E /* demo.md in Resources */ = {isa = PBXBuildFile; fileRef = E3351BF3F082BF5685793CC1 /* demo.md */; };
 		324CE062135E25164C7D6423 /* OutlineView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDC36C15C99E24736AAC14D7 /* OutlineView.swift */; };
 		3428F352FF6B12A6906D4017 /* FindOverlay_iOS.swift in Sources */ = {isa = PBXBuildFile; fileRef = C94AA3C8EFA1859FF210DDB5 /* FindOverlay_iOS.swift */; };
+		F135CA86EA3F0779A51475A3 /* ModeBar_iOS.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A42CE9B36E4C68C3B07E697 /* ModeBar_iOS.swift */; };
 		36324D86D62F33B54B9AE118 /* cmark in Frameworks */ = {isa = PBXBuildFile; productRef = 1CD35FCFD8F498FC6C33EF56 /* cmark */; };
 		37841F8D2B5C2473FC2DA6ED /* EditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E51DE45C70B835BE228F2490 /* EditorView.swift */; };
 		380216F3B2041712E4912A84 /* cmark in Frameworks */ = {isa = PBXBuildFile; productRef = F06679E9F36A24916B66EE9A /* cmark */; };
@@ -186,6 +187,7 @@
 		C05C489CD6E64B40B0B99C3C /* ScratchpadShortcuts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScratchpadShortcuts.swift; sourceTree = "<group>"; };
 		C7DCB8EB21362B8AB0F56733 /* highlight-theme.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = "highlight-theme.css"; sourceTree = "<group>"; };
 		C94AA3C8EFA1859FF210DDB5 /* FindOverlay_iOS.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FindOverlay_iOS.swift; sourceTree = "<group>"; };
+		6A42CE9B36E4C68C3B07E697 /* ModeBar_iOS.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModeBar_iOS.swift; sourceTree = "<group>"; };
 		CA9E92AA6EF56BB0F664DC13 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		CDC36C15C99E24736AAC14D7 /* OutlineView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineView.swift; sourceTree = "<group>"; };
 		CEEF8734B5B7F58AFFB96507 /* ClearlyUITextView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClearlyUITextView.swift; sourceTree = "<group>"; };
@@ -255,6 +257,7 @@
 				4CDCD67557D347555AA44FB8 /* EditorView_iOS.swift */,
 				C94AA3C8EFA1859FF210DDB5 /* FindOverlay_iOS.swift */,
 				624D47EFEB8A24A7CAB80917 /* Info-iOS.plist */,
+				6A42CE9B36E4C68C3B07E697 /* ModeBar_iOS.swift */,
 				B348147C9A4CE32444141361 /* OutlineSheet_iOS.swift */,
 				945EE1898717DF117AF22F22 /* PreviewView_iOS.swift */,
 				C76EDB2F6E578F2DC03C5040 /* PreviewExtension */,
@@ -672,6 +675,7 @@
 				9469BAE2692FA321FCB4CB48 /* EditorView_iOS.swift in Sources */,
 				3428F352FF6B12A6906D4017 /* FindOverlay_iOS.swift in Sources */,
 				2523A2417BBFE4C13BA95FC3 /* MarkdownDocument.swift in Sources */,
+				F135CA86EA3F0779A51475A3 /* ModeBar_iOS.swift in Sources */,
 				B9B8591DE86341AA8ED63F14 /* OutlineSheet_iOS.swift in Sources */,
 				995979C4D972C435C6F41345 /* PreviewView_iOS.swift in Sources */,
 			);
