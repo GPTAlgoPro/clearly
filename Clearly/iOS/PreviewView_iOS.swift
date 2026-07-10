@@ -37,6 +37,48 @@ struct PreviewView_iOS: UIViewRepresentable {
         "\(fontSize)|\(fontFamily)|\(hideFrontmatter)|\(LocalImageSupport.fileURLKeyFragment(fileURL))|\(markdown.hashValue)"
     }
 
+    private var mobileWrappingCSS: String {
+        """
+        body {
+            overflow-wrap: anywhere;
+            word-break: break-word;
+        }
+
+        p, li, blockquote, dd, td, th, figcaption, .callout, .toc {
+            overflow-wrap: anywhere;
+            word-break: break-word;
+        }
+
+        pre {
+            overflow-x: hidden;
+            white-space: pre-wrap;
+        }
+
+        pre code,
+        pre code * {
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+            word-break: break-word;
+        }
+
+        .code-line {
+            white-space: pre-wrap;
+        }
+
+        .table-wrapper {
+            overflow-x: visible;
+        }
+
+        table {
+            table-layout: fixed;
+        }
+
+        th {
+            white-space: normal;
+        }
+        """
+    }
+
     func makeCoordinator() -> Coordinator {
         Coordinator()
     }
@@ -110,6 +152,7 @@ struct PreviewView_iOS: UIViewRepresentable {
             padding-bottom: max(32px, env(safe-area-inset-bottom));
             padding-left: max(20px, env(safe-area-inset-left));
         }
+        \(mobileWrappingCSS)
         </style>
         </head>
         <body>\(htmlBody)</body>

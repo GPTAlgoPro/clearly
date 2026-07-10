@@ -449,7 +449,7 @@ struct PreviewView: NSViewRepresentable {
             guard let searchText = notification.userInfo?["text"] as? String,
                   !searchText.isEmpty else { return }
             pendingHighlightText = searchText
-            guard !isLoadingContent, let webView else { return }
+            guard !isLoadingContent else { return }
             applyPendingHighlight()
         }
 

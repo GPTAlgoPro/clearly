@@ -245,3 +245,22 @@ targets:
           CODE_SIGN_STYLE: Automatic
         Release:
           CODE_SIGN_STYLE: Automatic
+
+schemes:
+  Clearly:
+    build:
+      targets:
+        Clearly: all
+    run:
+      config: Debug
+    archive:
+      config: Release
+
+  Clearly-iOS:
+    build:
+      targets:
+        Clearly-iOS: all
+    run:
+      config: Debug
+    archive:
+      config: Release
