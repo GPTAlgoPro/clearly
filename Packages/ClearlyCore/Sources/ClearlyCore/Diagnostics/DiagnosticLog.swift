@@ -20,11 +20,27 @@ public enum DiagnosticLog {
 
     private static let fileQueue = DispatchQueue(label: "com.sabotage.clearly.log")
 
-    /// Log to both os_log and a persistent file that survives force-quit
+    /// Log to both os_log and a persistent file that survives force-quit.
+    /// High-frequency paths (editor layout, per-keystroke highlight) should use
+    /// `debug` so bug-report exports stay readable.
     public static func log(_ message: String) {
-        logger.info("\(message, privacy: .public)")
+        write(message, category: "lifecycle")
+    }
+
+    /// Verbose diagnostic line — still goes to os_log, but is omitted from the
+    /// on-disk diagnostic log unless `CLEARLY_VERBOSE_DIAGNOSTICS` is set.
+    public static func debug(_ message: String) {
+        logger.debug("\(message, privacy: .public)")
+        guard ProcessInfo.processInfo.environment["CLEARLY_VERBOSE_DIAGNOSTICS"] != nil else { return }
+        write(message, category: "debug")
+    }
+
+    private static func write(_ message: String, category: String) {
+        if category == "lifecycle" {
+            logger.info("\(message, privacy: .public)")
+        }
         let timestamp = dateFormatter.string(from: Date())
-        let line = "[\(timestamp)] [lifecycle] \(message)\n"
+        let line = "[\(timestamp)] [\(category)] \(message)\n"
         guard let url = logFileURL, let data = line.data(using: .utf8) else { return }
         fileQueue.async {
             if let handle = try? FileHandle(forWritingTo: url) {

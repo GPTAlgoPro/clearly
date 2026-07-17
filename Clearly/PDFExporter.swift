@@ -66,6 +66,7 @@ final class PDFExporter: NSObject, WKNavigationDelegate {
         <body>\(htmlBody)</body>
         \(MathSupport.scriptHTML(for: htmlBody))
         \(TableSupport.scriptHTML(for: htmlBody))
+        \(MermaidSupport.scriptHTML(for: htmlBody))
         \(SyntaxHighlightSupport.scriptHTML(for: htmlBody))
         </html>
         """
@@ -83,6 +84,11 @@ final class PDFExporter: NSObject, WKNavigationDelegate {
                 try await waitForImages(in: webView)
             } catch {
                 // If image waiting JS fails, continue instead of blocking.
+            }
+            do {
+                try await waitForMermaid(in: webView)
+            } catch {
+                // If mermaid waiting fails, continue with fallback/source text.
             }
 
             let isExport = !isPrint
@@ -186,6 +192,31 @@ final class PDFExporter: NSObject, WKNavigationDelegate {
                 );
             }
             await new Promise(resolve => setTimeout(resolve, 50));
+            return true;
+            """,
+            arguments: [:],
+            in: nil,
+            contentWorld: .page
+        )
+    }
+
+    private func waitForMermaid(in webView: WKWebView) async throws {
+        _ = try await webView.callAsyncJavaScript(
+            """
+            if (!document.querySelector('.mermaid, pre code.language-mermaid')) {
+                return true;
+            }
+            if (window.__mermaidReady) {
+                return true;
+            }
+            await new Promise(resolve => {
+                const finish = () => {
+                    clearTimeout(timeout);
+                    resolve(null);
+                };
+                const timeout = setTimeout(finish, 2000);
+                window.addEventListener('mermaid-ready', finish, { once: true });
+            });
             return true;
             """,
             arguments: [:],

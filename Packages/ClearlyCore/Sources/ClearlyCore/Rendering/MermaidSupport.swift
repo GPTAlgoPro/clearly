@@ -15,13 +15,18 @@ public enum MermaidSupport {
     /// broken mermaid bundle can't throw and skip later preview scripts.
     public static func scriptHTML(for htmlBody: String) -> String {
         guard htmlBody.contains("language-mermaid") else { return "" }
-        guard let mermaidURL = resourceURL(named: "mermaid.min.js") else {
-            return ""
+        // When the app bundle is unavailable (e.g. `swift test`), still emit the
+        // init/fallback script so callers and unit tests can assert behavior.
+        // In the real app, Bundle.main supplies mermaid.min.js.
+        let srcTag: String
+        if let mermaidURL = resourceURL(named: "mermaid.min.js") {
+            srcTag = "<script src=\"\(mermaidURL)\"></script>\n"
+        } else {
+            srcTag = ""
         }
 
         return """
-        <script src="\(mermaidURL)"></script>
-        <script>
+        \(srcTag)<script>
         (function() {
             if (typeof mermaid === 'undefined') { return; }
             try {

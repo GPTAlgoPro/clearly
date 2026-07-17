@@ -1,17 +1,25 @@
 import Foundation
 
 public final class StatusBarState: ObservableObject {
+    /// Full-document markdown strip/count is expensive; debounce only past this
+    /// size so short docs stay snappy and existing unit tests stay synchronous.
+    public static let debounceThresholdUTF16Length = 8_000
+    public static let debounceInterval: TimeInterval = 0.3
+
     @Published public private(set) var counts: MarkdownStats.Counts = .empty
 
     private var lastText: String = ""
     private var lastSelection: NSRange = NSRange(location: 0, length: 0)
     private var cachedTotals: MarkdownStats.Counts = .empty
     private var hasCachedTotals = false
+    private var recomputeWork: DispatchWorkItem?
 
     public init() {}
 
     /// Replace the cached document text and recompute. Selection length is
     /// preserved if it still fits inside the new text; otherwise it collapses.
+    /// Large documents debounce the full-document stats pass so typing stays
+    /// responsive; selection updates still use the last completed totals.
     public func updateText(_ text: String) {
         lastText = text
         hasCachedTotals = false
@@ -19,7 +27,7 @@ public final class StatusBarState: ObservableObject {
         if lastSelection.location + lastSelection.length > nsLength {
             lastSelection = NSRange(location: 0, length: 0)
         }
-        recomputeAll()
+        scheduleRecomputeAll(immediate: nsLength < Self.debounceThresholdUTF16Length)
     }
 
     /// Replace just the selection range. Caller passes the current text so
@@ -30,9 +38,12 @@ public final class StatusBarState: ObservableObject {
         lastSelection = range
         if hasCachedTotals {
             recomputeSelectionOnly()
-        } else {
+        } else if (text as NSString).length < Self.debounceThresholdUTF16Length {
+            recomputeWork?.cancel()
             recomputeAll()
         }
+        // Else: a debounced full recompute is already pending; selection counts
+        // will catch up when it finishes.
     }
 
     /// Clear selection without changing the cached text — used when the
@@ -42,8 +53,29 @@ public final class StatusBarState: ObservableObject {
         if hasCachedTotals {
             recomputeSelectionOnly()
         } else {
+            recomputeWork?.cancel()
             recomputeAll()
         }
+    }
+
+    /// Flush any pending debounced recompute. Used by tests and document close.
+    public func flushPendingRecompute() {
+        recomputeWork?.cancel()
+        recomputeWork = nil
+        recomputeAll()
+    }
+
+    private func scheduleRecomputeAll(immediate: Bool) {
+        recomputeWork?.cancel()
+        if immediate {
+            recomputeAll()
+            return
+        }
+        let work = DispatchWorkItem { [weak self] in
+            self?.recomputeAll()
+        }
+        recomputeWork = work
+        DispatchQueue.main.asyncAfter(deadline: .now() + Self.debounceInterval, execute: work)
     }
 
     private func recomputeAll() {

@@ -28,4 +28,27 @@ final class StatusBarStateTests: XCTestCase {
         state.updateText("one two three")
         XCTAssertEqual(state.counts.totalWords, 3)
     }
+
+    func testLargeDocumentTextUpdateIsDebounced() {
+        let state = StatusBarState()
+        let large = String(repeating: "word ", count: StatusBarState.debounceThresholdUTF16Length / 5 + 1)
+
+        state.updateText(large)
+        XCTAssertEqual(state.counts.totalWords, 0, "debounced update should not publish immediately")
+
+        let expectation = expectation(description: "debounced counts")
+        DispatchQueue.main.asyncAfter(deadline: .now() + StatusBarState.debounceInterval + 0.2) {
+            XCTAssertGreaterThan(state.counts.totalWords, 0)
+            expectation.fulfill()
+        }
+        wait(for: [expectation], timeout: 2.0)
+    }
+
+    func testFlushPendingRecomputeForcesImmediateCounts() {
+        let state = StatusBarState()
+        let large = String(repeating: "word ", count: StatusBarState.debounceThresholdUTF16Length / 5 + 1)
+        state.updateText(large)
+        state.flushPendingRecompute()
+        XCTAssertGreaterThan(state.counts.totalWords, 0)
+    }
 }

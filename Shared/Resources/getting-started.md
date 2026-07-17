@@ -1,40 +1,32 @@
 # Getting Started
 
-Welcome to Clearly. This document is fully editable — play with it as much as you want. When you're ready, press `⌘N` to start a blank note, or click **Add Vault** in the sidebar toolbar to point Clearly at a folder of markdown files. Here's a quick tour of what else you can do.
+Welcome to Clearly. This document is fully editable — play with it as much as you want. When you're ready, press `⌘N` (Mac) or create a new document from the document browser (iOS) to start writing.
 
-## Connect your notes
+Clearly is a focused markdown editor: one document per window, with a syntax-highlighted editor and a live preview. There is no vault index, sidebar file tree, or wiki-link graph — just your `.md` files.
 
-The real power of Clearly is linking your thinking together.
+## Edit and preview
 
-### Wiki links
+- **Editor** (`Cmd+1` on Mac) — write markdown with syntax highlighting
+- **Preview** (`Cmd+2` on Mac) — read the rendered result, including tables, math, Mermaid diagrams, callouts, and code blocks
 
-Type `[[` in the editor to link to another file. Clearly will suggest matches as you type. Links look like this: `[[Some Other Note]]`. You can alias them too: `[[Some Other Note|click here]]`.
+## Find your place
 
-In preview mode, wiki links are clickable and navigate between your notes.
+- **Find** (`Cmd+F`) — search within the current document
+- **Outline** (`Cmd+Shift+O` on Mac) — jump by headings in the current document
 
-### Tags
-
-Add `#tags` anywhere in your text. They work in the editor, in preview, and Clearly indexes them across your entire vault. Use slashes for hierarchy: `#work/projects`.
-
-## Find things fast
-
-- **Quick Switcher** (`Cmd+P`) — Jump to any file by name
-- **Backlinks** (`Cmd+Shift+B`) — See every page that links to the current one
-- **Outline** (`Cmd+Shift+O`) — Navigate by headings in the current document
-
-## Keyboard shortcuts
+## Keyboard shortcuts (Mac)
 
 | Shortcut | Action |
 |----------|--------|
 | `Cmd+1` | Editor mode |
 | `Cmd+2` | Preview mode |
-| `Cmd+P` | Quick Switcher |
-| `Cmd+L` | Toggle sidebar |
+| `Cmd+F` | Find in document |
 | `Cmd+Shift+O` | Document outline |
-| `Cmd+Shift+B` | Backlinks panel |
+| `Cmd+Shift+E` | Export PDF |
+| `Cmd+Shift+P` | Print |
 
 ## Go deeper
 
-For a full showcase of Clearly's markdown support — tables, math, diagrams, code blocks, callouts, and more — open **Help > Sample Document** from the menu bar.
+For a full showcase of Clearly's markdown support — tables, math, diagrams, code blocks, callouts, and more — open **Help > Sample Document** from the menu bar (Mac).
 
 Happy writing.

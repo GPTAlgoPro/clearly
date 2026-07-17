@@ -267,7 +267,7 @@ struct EditorView: NSViewRepresentable {
         context.coordinator.updateCount += 1
         let count = context.coordinator.updateCount
         if count <= 5 || count % 100 == 0 {
-            DiagnosticLog.log("updateNSView #\(count)")
+            DiagnosticLog.debug("updateNSView #\(count)")
         }
 
         // Always refresh colors (handles appearance changes via @Environment colorScheme)
@@ -281,7 +281,7 @@ struct EditorView: NSViewRepresentable {
         let appearanceChanged = context.coordinator.lastColorScheme != currentScheme || context.coordinator.lastFontSize != currentFontSize
         if appearanceChanged {
             if count <= 5 {
-                DiagnosticLog.log("updateNSView #\(count): appearance changed (scheme=\(currentScheme), fontSize=\(currentFontSize))")
+                DiagnosticLog.debug("updateNSView #\(count): appearance changed (scheme=\(currentScheme), fontSize=\(currentFontSize))")
             }
             context.coordinator.lastColorScheme = currentScheme
             context.coordinator.lastFontSize = currentFontSize
@@ -325,7 +325,7 @@ struct EditorView: NSViewRepresentable {
             && context.coordinator.pendingBindingUpdates == 0
             && !textView.hasMarkedText()
             && textMismatch {
-            DiagnosticLog.log("updateNSView #\(count): external text change (\(text.count) chars)")
+            DiagnosticLog.log("updateNSView: external text change (\(text.count) chars)")
             context.coordinator.isUpdating = true
             let selectedRanges = textView.selectedRanges
             textView.string = text
@@ -347,11 +347,11 @@ struct EditorView: NSViewRepresentable {
             context.coordinator.gutterView?.selectionDidChange(selectedRange: textView.selectedRange())
             context.coordinator.isUpdating = false
         } else if context.coordinator.isUpdating && count <= 5 {
-            DiagnosticLog.log("updateNSView #\(count): skipped text check (isUpdating)")
+            DiagnosticLog.debug("updateNSView #\(count): skipped text check (isUpdating)")
         }
 
         if count <= 5 || count % 100 == 0 {
-            DiagnosticLog.log("updateNSView #\(count) done")
+            DiagnosticLog.debug("updateNSView #\(count) done")
         }
     }
 
@@ -587,11 +587,11 @@ struct EditorView: NSViewRepresentable {
 
             // Skip if we're the ones setting text programmatically (from updateNSView)
             if isUpdating {
-                DiagnosticLog.log("textDidChange skipped (isUpdating)")
+                DiagnosticLog.debug("textDidChange skipped (isUpdating)")
                 return
             }
 
-            DiagnosticLog.log("textDidChange (\(textView.textStorage?.length ?? 0) chars)")
+            DiagnosticLog.debug("textDidChange (\(textView.textStorage?.length ?? 0) chars)")
 
             // Block updateNSView from replacing text while binding update is pending.
             // Without this, SwiftUI can call updateNSView (e.g., from a layout pass
@@ -688,7 +688,7 @@ struct EditorView: NSViewRepresentable {
             guard !isHighlightingInProgress else {
                 scrollSuppressCount += 1
                 if scrollSuppressCount == 1 || scrollSuppressCount % 100 == 0 {
-                    DiagnosticLog.log("scrollViewDidScroll suppressed ×\(scrollSuppressCount)")
+                    DiagnosticLog.debug("scrollViewDidScroll suppressed ×\(scrollSuppressCount)")
                 }
                 return
             }

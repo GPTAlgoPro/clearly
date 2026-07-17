@@ -404,7 +404,11 @@ public final class MarkdownSyntaxHighlighter: NSObject {
 
         let elapsed = (CACurrentMediaTime() - startTime) * 1000
         let tag = caller.isEmpty ? "" : "(\(caller))"
-        DiagnosticLog.log("highlightAll\(tag): \(textStorage.length) chars in \(Int(elapsed))ms")
+        if elapsed >= 16 {
+            DiagnosticLog.log("highlightAll\(tag): \(textStorage.length) chars in \(Int(elapsed))ms")
+        } else {
+            DiagnosticLog.debug("highlightAll\(tag): \(textStorage.length) chars in \(Int(elapsed))ms")
+        }
     }
 
     // MARK: - Incremental Highlighting
@@ -555,7 +559,7 @@ public final class MarkdownSyntaxHighlighter: NSObject {
             applyProtectedBlockStyle(block, to: textStorage, range: paragraphRange)
             textStorage.endEditing()
             let elapsed = (CACurrentMediaTime() - startTime) * 1000
-            DiagnosticLog.log("highlightAround(\(caller)): inside protected block, \(paragraphRange) in \(Int(elapsed))ms")
+            DiagnosticLog.debug("highlightAround(\(caller)): inside protected block, \(paragraphRange) in \(Int(elapsed))ms")
             return
         }
 
@@ -726,7 +730,11 @@ public final class MarkdownSyntaxHighlighter: NSObject {
         textStorage.endEditing()
 
         let elapsed = (CACurrentMediaTime() - startTime) * 1000
-        DiagnosticLog.log("highlightAround(\(caller)): \(paragraphRange) in \(Int(elapsed))ms")
+        if elapsed >= 16 {
+            DiagnosticLog.log("highlightAround(\(caller)): \(paragraphRange) in \(Int(elapsed))ms")
+        } else {
+            DiagnosticLog.debug("highlightAround(\(caller)): \(paragraphRange) in \(Int(elapsed))ms")
+        }
     }
 
     // MARK: - Public Query

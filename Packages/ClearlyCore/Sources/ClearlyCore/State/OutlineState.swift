@@ -1,13 +1,16 @@
 import Foundation
 
 public struct HeadingItem: Identifiable, Hashable {
-    public let id = UUID()
+    /// Stable across re-parses of the same heading location/title so SwiftUI
+    /// outline lists don't flicker or lose scroll position on every keystroke.
+    public let id: String
     public let level: Int       // 1-6
     public let title: String    // Inline markdown stripped
     public let range: NSRange   // Location in document text
     public let previewAnchor: PreviewSourceAnchor
 
     public init(level: Int, title: String, range: NSRange, previewAnchor: PreviewSourceAnchor) {
+        self.id = "\(level)|\(range.location)|\(range.length)|\(title)"
         self.level = level
         self.title = title
         self.range = range
