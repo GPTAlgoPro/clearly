@@ -1,0 +1,25 @@
+# Xcode / SPM
+DerivedData/
+.build/
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+*.xcuserstate
+Package.resolved
+
+# Core ML weights (download via Scripts/download-model.sh)
+Resources/Models/*.mlpackage/
+Resources/Models/*.mlmodelc/
+Resources/Models/*.onnx
+Resources/Models/*.onnx.data
+
+# OS / IDE
+.DS_Store
+.idea/
+*.swp
+
+# Local outputs
+Exports/
+*.usdz
+*.obj
+*.mtl
